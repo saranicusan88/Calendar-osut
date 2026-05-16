@@ -1,0 +1,111 @@
+[
+  {
+    "id": "weekly-it",
+    "day": "Luni",
+    "time": "18:00",
+    "endTime": "19:30",
+    "title": "Ședință sefii IT",
+    "department": "IT",
+    "group": "Servicii",
+    "location": "Sala 101, UTCN",
+    "description": "Ședința săptămânală a serviciului IT. Se discută task-urile în lucru, blocaje și planuri pentru săptămâna viitoare.",
+    "categories": ["IT", "Intern"],
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": []
+  },
+  {
+    "id": "weekly-cultural",
+    "day": "Marți",
+    "time": "19:00",
+    "endTime": "20:30",
+    "title": "Ședință Cultural",
+    "department": "Cultural",
+    "group": "Direcții",
+    "location": "Sala de ședințe OSUT",
+    "description": "Ședința direcției Culturale. Se planifică evenimentele culturale și activitățile lunare.",
+    "categories": ["Cultural", "Intern"],
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": []
+  },
+  {
+    "id": "weekly-media",
+    "day": "Miercuri",
+    "time": "18:30",
+    "endTime": "20:00",
+    "title": "Ședință Media",
+    "department": "Media",
+    "group": "Servicii",
+    "location": "Online – Google Meet",
+    "description": "Ședința săptămânală a serviciului Media. Se discută conținutul pentru rețelele sociale și materialele vizuale.",
+    "categories": ["Media", "Intern"],
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": [
+      { "label": "Link Meet", "url": "https://meet.google.com/example" }
+    ]
+  },
+  {
+    "id": "weekly-educational",
+    "day": "Joi",
+    "time": "18:00",
+    "endTime": "19:30",
+    "title": "Ședință Educațional",
+    "department": "Educațional",
+    "group": "Direcții",
+    "location": "Sala 203, UTCN",
+    "description": "Ședința direcției Educaționale. Se planifică training-urile, workshopurile și colaborările cu facultățile.",
+    "categories": ["Educațional", "Intern"],
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": []
+  },
+  {
+    "id": "weekly-polihack",
+    "day": "Joi",
+    "time": "20:00",
+    "endTime": "21:00",
+    "title": "Ședință PoliHack",
+    "department": "PoliHack",
+    "group": "Proiecte",
+    "location": "Online – Discord",
+    "description": "Ședința echipei de organizare PoliHack. Se discută progresul pregătirilor pentru hackathon.",
+    "categories": ["PoliHack", "Intern"],
+    "imageUrl": "",
+    "instagramUrl": "https://instagram.com/polihack",
+    "links": [
+      { "label": "Site PoliHack", "url": "https://polihack.ro" }
+    ]
+  },
+  {
+    "id": "weekly-imagine",
+    "day": "Vineri",
+    "time": "18:00",
+    "endTime": "19:00",
+    "title": "Ședință Imagine",
+    "department": "Imagine",
+    "group": "Servicii",
+    "location": "Sala de ședințe OSUT",
+    "description": "Ședința serviciului Imagine. Se discută identitatea vizuală, campaniile și colaborările externe.",
+    "categories": ["Imagine", "Intern"],
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": []
+  },
+  {
+    "id": "weekly-sport",
+    "day": "Sâmbătă",
+    "time": "10:00",
+    "endTime": "11:30",
+    "title": "Ședință Sport și Sănătate",
+    "department": "Sport și sănătate",
+    "group": "Direcții",
+    "location": "Sala de sport UTCN",
+    "description": "Ședința direcției Sport și Sănătate. Se organizează activitățile sportive și campaniile de sănătate.",
+    "categories": ["Sport și sănătate", "Intern"],
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": []
+  }
+]

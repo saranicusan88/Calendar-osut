@@ -1,0 +1,65 @@
+[
+  {
+    "id": "sedinta-generala-mai",
+    "title": "Ședință Generală",
+    "date": "2026-05-12",
+    "time": "18:00",
+    "endTime": "20:00",
+    "location": "Aula Magna UTCN",
+    "group": "OSUT",
+    "categories": ["OSUT", "Intern"],
+    "description": "Ședința generală OSUT pentru toți membrii organizației. Se prezintă rapoartele departamentelor și se votează decizii organizaționale importante.",
+    "imageUrl": "",
+    "instagramUrl": "https://instagram.com/osut_cluj",
+    "links": [
+      { "label": "Ordinea de zi", "url": "https://example.com/ordine-de-zi" }
+    ]
+  },
+  {
+    "id": "adunare-generala-mai",
+    "title": "Adunare Generală",
+    "date": "2026-05-26",
+    "time": "17:00",
+    "endTime": "20:00",
+    "location": "Aula Magna UTCN",
+    "group": "OSUT",
+    "categories": ["OSUT", "Intern"],
+    "description": "Adunarea Generală OSUT – cel mai important for decizional al organizației. Se aleg noii lideri și se stabilesc direcțiile strategice.",
+    "imageUrl": "",
+    "instagramUrl": "https://instagram.com/osut_cluj",
+    "links": [
+      { "label": "Regulament", "url": "https://example.com/regulament" },
+      { "label": "Candidaturi", "url": "https://example.com/candidaturi" }
+    ]
+  },
+  {
+    "id": "gala-aniversara-2026",
+    "title": "Gala Aniversară OSUT",
+    "date": "2026-06-14",
+    "time": "19:00",
+    "endTime": "23:00",
+    "location": "Grand Hotel Italia, Cluj-Napoca",
+    "group": "OSUT",
+    "categories": ["OSUT", "Gala Aniversară", "Extern"],
+    "description": "Gala Aniversară OSUT – seara în care sărbătorim membrii, realizările și istoria organizației. Dress code: smart casual.",
+    "imageUrl": "",
+    "instagramUrl": "https://instagram.com/osut_cluj",
+    "links": [
+      { "label": "Formular participare", "url": "https://example.com/gala-formular" }
+    ]
+  },
+  {
+    "id": "eveniment-semestrial-toamna",
+    "title": "Kick-off Semestru II",
+    "date": "2026-05-05",
+    "time": "18:00",
+    "endTime": "20:30",
+    "location": "Sala Mare UTCN",
+    "group": "OSUT",
+    "categories": ["OSUT", "Intern"],
+    "description": "Eveniment de deschidere a noului semestru. Se prezintă planurile, proiectele și activitățile din perioada următoare. Toți membrii sunt invitați.",
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": []
+  }
+]

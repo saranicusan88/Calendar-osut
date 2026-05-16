@@ -1,0 +1,174 @@
+[
+  {
+    "id": "training-it-intro",
+    "title": "Training IT – Introducere în Web Dev",
+    "date": "2026-05-07",
+    "time": "18:00",
+    "endTime": "20:00",
+    "location": "Sala 101, UTCN",
+    "group": "Servicii",
+    "categories": ["IT", "Intern"],
+    "description": "Training introductiv pentru voluntarii interesați de zona de IT. Vom acoperi bazele HTML, CSS și JavaScript, plus procesul de lucru în cadrul OSUT.",
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": [
+      { "label": "Formular înscriere", "url": "https://example.com/formular-it" }
+    ]
+  },
+  {
+    "id": "workshop-media",
+    "title": "Workshop Fotografie & Reels",
+    "date": "2026-05-10",
+    "time": "14:00",
+    "endTime": "17:00",
+    "location": "Campus UTCN",
+    "group": "Servicii",
+    "categories": ["Media", "Intern"],
+    "description": "Workshop practic de fotografie și creare de reels pentru Instagram. Participanții vor învăța tehnici de bază și vor exersa direct pe teren.",
+    "imageUrl": "",
+    "instagramUrl": "https://instagram.com/osut_cluj",
+    "links": []
+  },
+  {
+    "id": "activitate-cultural",
+    "title": "Seară de Film – Cineclub OSUT",
+    "date": "2026-05-15",
+    "time": "20:00",
+    "endTime": "22:30",
+    "location": "Sala Festivă UTCN",
+    "group": "Direcții",
+    "categories": ["Cultural", "Intern"],
+    "description": "Prima ediție a Cineclubului OSUT. Proiecție de film urmată de o discuție moderată despre teme culturale și sociale.",
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": [
+      { "label": "Detalii eveniment", "url": "https://example.com/cineclub" }
+    ]
+  },
+  {
+    "id": "training-intern-leadership",
+    "title": "Training Leadership & Comunicare",
+    "date": "2026-05-16",
+    "time": "10:00",
+    "endTime": "14:00",
+    "location": "Sala de conferințe UTCN",
+    "group": "OSUT",
+    "categories": ["Educațional", "Intern"],
+    "description": "Training de dezvoltare personală axat pe leadership și comunicare eficientă. Susținut de un trainer extern cu experiență în ONG-uri.",
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": [
+      { "label": "Formular participare", "url": "https://example.com/training-leadership" }
+    ]
+  },
+  {
+    "id": "polihack-2026",
+    "title": "PoliHack 2026",
+    "date": "2026-05-22",
+    "time": "09:00",
+    "endTime": "21:00",
+    "location": "UTCN – mai multe săli",
+    "group": "Proiecte",
+    "categories": ["PoliHack", "Extern"],
+    "description": "Hackathon-ul studențesc organizat de OSUT. 12 ore de coding, idei și inovație. Echipe de 2-5 persoane, studenți din orice facultate.",
+    "imageUrl": "",
+    "instagramUrl": "https://instagram.com/polihack",
+    "links": [
+      { "label": "Site oficial", "url": "https://polihack.ro" },
+      { "label": "Înregistrare echipă", "url": "https://polihack.ro/register" }
+    ]
+  },
+  {
+    "id": "infotech-2026",
+    "title": "InfoTech – Conferință IT",
+    "date": "2026-05-28",
+    "time": "10:00",
+    "endTime": "18:00",
+    "location": "Aula Magna UTCN",
+    "group": "Proiecte",
+    "categories": ["InfoTech", "Extern"],
+    "description": "Conferința anuală de tehnologie și inovație organizată de OSUT. Speakeri din industrie, workshop-uri și networking.",
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": [
+      { "label": "Program", "url": "https://example.com/infotech-program" }
+    ]
+  },
+  {
+    "id": "cupa-sport-mai",
+    "title": "Cupa OSUT – Fotbal",
+    "date": "2026-05-09",
+    "time": "10:00",
+    "endTime": "16:00",
+    "location": "Terenul de sport UTCN",
+    "group": "Direcții",
+    "categories": ["Sport și sănătate", "Intern"],
+    "description": "Ediția de primăvară a Cupei OSUT la fotbal. Departamentele se înfruntă într-un turneu amical. Toți membrii pot participa.",
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": [
+      { "label": "Înscrie echipa", "url": "https://example.com/cupa-fotbal" }
+    ]
+  },
+  {
+    "id": "workshop-educatonal",
+    "title": "Workshop Studiu Eficient",
+    "date": "2026-05-13",
+    "time": "17:00",
+    "endTime": "19:00",
+    "location": "Sala 302, UTCN",
+    "group": "Direcții",
+    "categories": ["Educațional", "Extern"],
+    "description": "Workshop despre tehnici de studiu, managementul timpului și pregătirea pentru examene. Deschis tuturor studenților UTCN.",
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": []
+  },
+  {
+    "id": "activitate-tineret",
+    "title": "Ziua Porților Deschise – Viitor Student",
+    "date": "2026-05-19",
+    "time": "10:00",
+    "endTime": "15:00",
+    "location": "Campus UTCN",
+    "group": "Direcții",
+    "categories": ["Tineret", "Extern"],
+    "description": "Eveniment dedicat elevilor de liceu interesați să studieze la UTCN. Turul campusului, prezentări ale facultăților și sesiune de întrebări și răspunsuri.",
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": [
+      { "label": "Înregistrare vizitatori", "url": "https://example.com/open-day" }
+    ]
+  },
+  {
+    "id": "viitor-inginer-2026",
+    "title": "Viitor Inginer – Ediția a V-a",
+    "date": "2026-05-30",
+    "time": "09:00",
+    "endTime": "17:00",
+    "location": "UTCN – Laboratoare",
+    "group": "Proiecte",
+    "categories": ["Viitor Inginer", "Extern", "Educațional"],
+    "description": "Proiect educațional dedicat elevilor pasionați de tehnologie. Activități practice în laboratoarele UTCN, mentorat cu studenți și prezentări.",
+    "imageUrl": "",
+    "instagramUrl": "https://instagram.com/viitoringiner",
+    "links": [
+      { "label": "Site proiect", "url": "https://example.com/viitor-inginer" },
+      { "label": "Formular elevi", "url": "https://example.com/vi-formular" }
+    ]
+  },
+  {
+    "id": "it-media-collab",
+    "title": "Sprint IT × Media – Redesign Site",
+    "date": "2026-05-21",
+    "time": "18:00",
+    "endTime": "21:00",
+    "location": "Sala 101, UTCN",
+    "group": "Servicii",
+    "categories": ["IT", "Media", "Intern"],
+    "description": "Sesiune de lucru colaborativă între IT și Media pentru redesignul site-ului OSUT. Se lucrează pe structură, design și conținut.",
+    "imageUrl": "",
+    "instagramUrl": "",
+    "links": []
+  }
+]
